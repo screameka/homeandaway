@@ -50,8 +50,20 @@
   letter-spacing: var(--tracking-widest);
   text-transform: uppercase;
   color: var(--text-secondary);
-  opacity: 0.8;
+  opacity: 0.85;
   line-height: var(--lh-tight);
+}
+
+.footer-instagram-link {
+  text-decoration: none;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.footer-instagram-link:hover {
+  color: var(--text-primary);
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ------------------------------------------------------------------------

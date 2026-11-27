@@ -1,5 +1,6 @@
 /* ==========================================================================
-   ARTWORK GALLERY GRID SECTION & COLLAPSIBLE AUCTION (SPACE-GREY THEME)
+   EXHIBITION GALLERY SECTION (MINERAL / SPACE-GREY EDITORIAL THEME)
+   Each exhibition has its own title under Home & Away.
    ========================================================================== */
 
 .artwork-gallery-section {
@@ -8,169 +9,104 @@
   margin-bottom: clamp(4rem, 9vh, 8rem);
 }
 
-/* ------------------------------------------------------------------------
-   COLLAPSED STATE: EDITORIAL TOGGLE BANNER
-   ------------------------------------------------------------------------ */
-.gallery-collapsed-banner {
-  background-color: var(--bg-primary);
-  border: 1px solid var(--border-primary);
-  padding: clamp(1.75rem, 4vw, 3rem) clamp(1.5rem, 4vw, 3.5rem);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 2rem;
-  text-align: left;
-  transition: background-color 0.25s ease;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-}
-
-.gallery-collapsed-banner:hover {
-  background-color: #A6A5A3;
-}
-
-.collapsed-info {
+.exhibitions-stack {
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
-  max-width: 720px;
+  gap: clamp(3rem, 7vh, 6rem);
+  width: 100%;
 }
 
-.collapsed-meta-row {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
+.exhibition-gallery-block {
+  width: 100%;
+  border-top: 1px solid var(--border-primary);
+  padding-top: clamp(1.75rem, 4vw, 2.75rem);
 }
 
-.collapsed-badge {
-  font-size: 10px;
-  font-weight: var(--fw-semibold);
-  letter-spacing: var(--tracking-widest);
-  text-transform: uppercase;
-  background-color: var(--border-primary);
-  color: var(--bg-primary);
-  padding: 0.2rem 0.5rem;
-}
-
-.collapsed-count {
-  font-size: 10px;
-  font-weight: var(--fw-semibold);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-.collapsed-title {
-  font-size: clamp(20px, 2.4vw, 30px);
-  font-weight: var(--fw-regular);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--text-primary);
-  margin: 0;
-  line-height: 1.2;
-}
-
-.collapsed-subtitle {
-  font-size: clamp(11px, 1.1vw, 13px);
-  font-weight: var(--fw-medium);
-  letter-spacing: var(--tracking-wider);
-  text-transform: uppercase;
-  color: var(--text-secondary);
-  margin: 0;
-  line-height: 1.5;
-}
-
-.gallery-expand-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 1rem 1.75rem;
-  border: 1px solid var(--border-primary);
-  background-color: var(--text-primary);
-  color: var(--bg-primary);
-  font-family: var(--font-sans);
-  font-size: var(--fs-meta);
-  font-weight: var(--fw-semibold);
-  letter-spacing: var(--tracking-widest);
-  text-transform: uppercase;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all 0.2s ease;
-  flex-shrink: 0;
-}
-
-.gallery-expand-btn:hover {
-  background-color: #262626;
-  transform: translateY(-1px);
-}
-
-.expand-arrow {
-  font-size: 14px;
-}
-
-/* ------------------------------------------------------------------------
-   EXPANDED STATE: SECTION HEADER & COLLAPSE ACTION
-   ------------------------------------------------------------------------ */
-.gallery-expanded-content {
-  animation: fadeInGrid 0.35s ease-out forwards;
-}
-
-@keyframes fadeInGrid {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.gallery-header {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  margin-bottom: clamp(2.5rem, 6vh, 4.5rem);
-  padding-bottom: 1.5rem;
+.exhibition-gallery-block.is-collapsed {
   border-bottom: 1px solid var(--border-primary);
+  padding-bottom: clamp(1.75rem, 4vw, 2.75rem);
+}
+
+/* ------------------------------------------------------------------------
+   EXHIBITION HEADER (HOME & AWAY -> EXHIBITION TITLE)
+   ------------------------------------------------------------------------ */
+.exhibition-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
   text-align: left;
 }
 
-.gallery-header-top {
+.exhibition-gallery-block.is-expanded .exhibition-header {
+  margin-bottom: clamp(2.25rem, 5vh, 4rem);
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.exhibition-header-top {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 1.5rem;
 }
 
-.gallery-meta {
+.exhibition-title-group {
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: 0.45rem;
 }
 
-.gallery-meta-label {
-  font-size: var(--fs-meta);
+.exhibition-umbrella-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.exhibition-umbrella-badge {
+  font-size: 10px;
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  background-color: var(--border-primary);
+  color: var(--bg-primary);
+  padding: 0.2rem 0.55rem;
+}
+
+.exhibition-edition-label {
+  font-size: 10px;
   font-weight: var(--fw-semibold);
   letter-spacing: var(--tracking-widest);
   text-transform: uppercase;
   color: var(--text-muted);
 }
 
-.gallery-meta-title {
-  font-size: clamp(22px, 3vw, 36px);
+.exhibition-gallery-title {
+  font-size: clamp(24px, 3.4vw, 42px);
   font-weight: var(--fw-regular);
-  letter-spacing: var(--tracking-wide);
+  letter-spacing: var(--tracking-wider);
   text-transform: uppercase;
   color: var(--text-primary);
   margin: 0;
   line-height: 1.15;
 }
 
-.gallery-collapse-btn {
+.exhibition-gallery-subtitle {
+  font-size: clamp(11px, 1.1vw, 13px);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  max-width: 740px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.gallery-toggle-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 1rem;
+  gap: 0.65rem;
+  padding: 0.6rem 1.1rem;
   border: 1px solid var(--border-primary);
   background-color: transparent;
   color: var(--text-primary);
@@ -181,39 +117,49 @@
   text-transform: uppercase;
   cursor: pointer;
   white-space: nowrap;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  flex-shrink: 0;
 }
 
-.gallery-collapse-btn:hover {
+.gallery-toggle-btn:hover {
   background-color: var(--text-primary);
   color: var(--bg-primary);
 }
 
-.gallery-subtitle {
-  font-size: clamp(11px, 1.1vw, 13px);
-  font-weight: var(--fw-medium);
-  letter-spacing: var(--tracking-wider);
-  text-transform: uppercase;
-  color: var(--text-secondary);
-  max-width: 720px;
-  line-height: 1.6;
-  margin: 0;
+.toggle-indicator {
+  font-size: 14px;
+  line-height: 1;
 }
 
 /* ------------------------------------------------------------------------
-   GALLERY GRID & ARTWORK CARDS
+   EXPANDED GALLERY GRID & PAINTING CARDS
    ------------------------------------------------------------------------ */
+.gallery-expanded-content {
+  animation: fadeInGrid 0.35s ease-out forwards;
+}
+
+@keyframes fadeInGrid {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .gallery-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: clamp(2rem, 4vw, 3.5rem);
+  gap: clamp(2.25rem, 4.5vw, 3.75rem);
   width: 100%;
 }
 
 .artwork-card {
   display: flex;
   flex-direction: column;
-  gap: 1.1rem;
+  gap: 0.9rem;
   cursor: pointer;
   outline: none;
   text-align: left;
@@ -224,26 +170,39 @@
   outline-offset: 4px;
 }
 
-/* Image Frame Container & Lot Badge */
+/* Painting Frame */
 .artwork-image-frame {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
-  background-color: #1E1E1D;
+  aspect-ratio: 3 / 4;
+  background-color: #161615;
   border: 1px solid var(--border-primary);
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-/* Blank / Coming Soon Luxury Placeholder Canvas */
+.artwork-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.artwork-card:hover .artwork-card-img {
+  transform: scale(1.03);
+}
+
+/* Minimal Gallery Placeholder Frame (when awaiting image) */
 .artwork-placeholder-canvas {
   width: 100%;
   height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: radial-gradient(circle at center, #2D2C2A 0%, #151514 100%);
-  position: relative;
-  border: 1px dashed rgba(255, 255, 255, 0.12);
+  background: radial-gradient(circle at center, #282725 0%, #161615 100%);
   box-sizing: border-box;
 }
 
@@ -251,104 +210,41 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.45rem;
   text-align: center;
   padding: 1.5rem;
 }
 
 .placeholder-watermark {
-  font-size: 10px;
-  font-weight: var(--fw-semibold);
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.25);
-}
-
-.placeholder-badge {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.25rem;
-  padding: 0.75rem 1.25rem;
-  background: rgba(0, 0, 0, 0.4);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  backdrop-filter: blur(6px);
-}
-
-.placeholder-lock-icon {
-  font-size: 14px;
-  margin-bottom: 0.1rem;
-}
-
-.placeholder-main-text {
-  font-size: 11px;
-  font-weight: var(--fw-semibold);
-  letter-spacing: var(--tracking-widest);
-  text-transform: uppercase;
-  color: #F5F5F3;
-}
-
-.placeholder-sub-text {
-  font-size: 9px;
-  font-weight: var(--fw-medium);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-.placeholder-footer-tag {
   font-size: 9px;
   font-weight: var(--fw-semibold);
-  letter-spacing: var(--tracking-widest);
+  letter-spacing: 0.28em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.35);
-  margin-top: 0.2rem;
 }
 
-.card-status-coming-soon {
-  color: #D4AF37; /* Elegant warm gold */
-}
-
-.price-value-coming-soon {
-  font-size: clamp(12px, 1.1vw, 14px);
-  color: var(--text-secondary);
-  letter-spacing: var(--tracking-wide);
-}
-
-.card-lot-badge {
-  position: absolute;
-  top: 0.75rem;
-  left: 0.75rem;
-  z-index: 5;
-  font-size: 10px;
-  font-weight: var(--fw-semibold);
+.placeholder-exhibition-name {
+  font-size: 12px;
+  font-weight: var(--fw-medium);
   letter-spacing: var(--tracking-widest);
   text-transform: uppercase;
-  background-color: var(--border-primary);
-  color: var(--bg-primary);
-  padding: 0.2rem 0.5rem;
+  color: rgba(255, 255, 255, 0.8);
 }
 
-.artwork-card-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.artwork-card:hover .artwork-card-img {
-  transform: scale(1.04);
+.placeholder-plate-number {
+  font-size: 9px;
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 0.25rem;
 }
 
 /* Hover Overlay */
 .artwork-hover-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-color: rgba(11, 11, 11, 0.45);
+  inset: 0;
+  background-color: rgba(11, 11, 11, 0.38);
   backdrop-filter: blur(2px);
   -webkit-backdrop-filter: blur(2px);
   opacity: 0;
@@ -356,7 +252,7 @@
   align-items: center;
   justify-content: center;
   transition: opacity 0.3s ease;
-  z-index: 6;
+  z-index: 4;
 }
 
 .artwork-card:hover .artwork-hover-overlay {
@@ -370,21 +266,15 @@
   text-transform: uppercase;
   color: #FFFFFF;
   padding: 0.6rem 1.2rem;
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  background-color: rgba(11, 11, 11, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  background-color: rgba(11, 11, 11, 0.45);
 }
 
-/* Metadata & Auction Pricing */
+/* Painting Title & Optional Metadata */
 .artwork-card-info {
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
-}
-
-.card-artist-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  gap: 0.3rem;
 }
 
 .card-artist {
@@ -395,81 +285,34 @@
   color: var(--text-muted);
 }
 
-.card-status-badge {
-  font-size: 9px;
-  font-weight: var(--fw-semibold);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: #1A6B3C;
-}
-
 .card-title {
-  font-size: clamp(16px, 1.6vw, 20px);
-  font-weight: var(--fw-regular);
+  font-size: clamp(15px, 1.5vw, 19px);
+  font-weight: var(--fw-medium);
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
   color: var(--text-primary);
   margin: 0;
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
 .card-medium {
-  font-size: clamp(11px, 1vw, 13px);
+  font-size: clamp(11px, 1vw, 12px);
   font-weight: var(--fw-regular);
+  letter-spacing: 0.04em;
   color: var(--text-secondary);
   margin: 0;
   line-height: 1.4;
 }
 
-.card-pricing-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  padding-top: 0.6rem;
-  margin-top: 0.35rem;
-  border-top: 1px solid var(--border-subtle);
-}
-
-.price-block,
-.bids-count-block {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-}
-
-.price-label,
-.bids-label {
-  font-size: 9px;
-  font-weight: var(--fw-semibold);
-  letter-spacing: var(--tracking-widest);
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-.price-value {
-  font-size: clamp(13px, 1.3vw, 16px);
-  font-weight: var(--fw-semibold);
-  color: var(--text-primary);
-}
-
-.bids-value {
-  font-size: 11px;
-  font-weight: var(--fw-medium);
-  color: var(--text-secondary);
-}
-
 /* ------------------------------------------------------------------------
    RESPONSIVE BREAKPOINTS
    ------------------------------------------------------------------------ */
-
-/* Tablet (768px – 1023px) */
 @media (min-width: 768px) {
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* Desktop (1280px+) */
 @media (min-width: 1280px) {
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -477,16 +320,10 @@
   }
 }
 
-/* Mobile (≤767px) */
 @media (max-width: 767px) {
-  .gallery-collapsed-banner {
+  .exhibition-header-top {
     flex-direction: column;
     align-items: flex-start;
-    gap: 1.25rem;
-  }
-
-  .gallery-expand-btn {
-    width: 100%;
-    justify-content: center;
+    gap: 1rem;
   }
 }

@@ -1,141 +1,78 @@
 /* ==========================================================================
-   HOME & AWAY — EXHIBITION ARTWORK & AUCTION DATA CONFIGURATION
+   HOME & AWAY — EXHIBITION GALLERY DATA CONFIGURATION
+   Each exhibition under Home & Away carries its own curatorial title & works.
    ========================================================================== */
 
+import findingNeverlandImg from '../assets/artworks/finding-neverland.jpg';
+import paranoiasChildImg from '../assets/artworks/paranoias-child.jpg';
+import stillInBeautyImg from '../assets/artworks/still-in-beauty-and-in-chaos.jpg';
+import metalFaceIvImg from '../assets/artworks/metal-face-iv.jpg';
 
-export const GALLERY_HEADER = {
-  sectionLabel: 'EXHIBITION CATALOGUE — UNVEILING NOVEMBER 2026',
-  sectionTitle: 'CURATED PAINTINGS & LIVE LOTS',
-  subtitle: 'FULL CATALOGUE PHOTOGRAPHY, CURATORIAL SPECIFICATIONS, AND SILENT AUCTION BIDS UNVEIL LIVE IN NOVEMBER 2026. JOIN THE WAITLIST FOR PRIVATE PREVIEW ACCESS.',
-};
+export const ENQUIRY_EMAIL = 'thealienculture@gmail.com';
 
-export const ARTWORKS = [
+export const EXHIBITIONS = [
   {
-    id: 'artwork-01',
-    lotNumber: 'LOT 01',
-    title: 'UNTITLED (LOT 01)',
-    artist: 'ARTIST TBA',
-    year: '2026',
-    medium: 'Painting on Canvas — Unveiling Nov 2026',
-    dimensions: 'Unrevealed',
-    image: null,
-    isComingSoon: true,
-    curatorialNote:
-      'Curatorial documentation, artwork titles, high-resolution plates, and opening bids for Lot 01 will be unveiled live during the November 2026 inaugural exhibition in Lagos.',
-    estimate: 'ESTIMATE ON REQUEST',
-    currentBid: null,
-    bidCount: 0,
-    status: 'COMING SOON',
-    minIncrement: 500,
-  },
-  {
-    id: 'artwork-02',
-    lotNumber: 'LOT 02',
-    title: 'UNTITLED (LOT 02)',
-    artist: 'ARTIST TBA',
-    year: '2026',
-    medium: 'Painting on Canvas — Unveiling Nov 2026',
-    dimensions: 'Unrevealed',
-    image: null,
-    isComingSoon: true,
-    curatorialNote:
-      'Curatorial documentation, artwork titles, high-resolution plates, and opening bids for Lot 02 will be unveiled live during the November 2026 inaugural exhibition in Lagos.',
-    estimate: 'ESTIMATE ON REQUEST',
-    currentBid: null,
-    bidCount: 0,
-    status: 'COMING SOON',
-    minIncrement: 500,
-  },
-  {
-    id: 'artwork-03',
-    lotNumber: 'LOT 03',
-    title: 'UNTITLED (LOT 03)',
-    artist: 'ARTIST TBA',
-    year: '2026',
-    medium: 'Painting on Canvas — Unveiling Nov 2026',
-    dimensions: 'Unrevealed',
-    image: null,
-    isComingSoon: true,
-    curatorialNote:
-      'Curatorial documentation, artwork titles, high-resolution plates, and opening bids for Lot 03 will be unveiled live during the November 2026 inaugural exhibition in Lagos.',
-    estimate: 'ESTIMATE ON REQUEST',
-    currentBid: null,
-    bidCount: 0,
-    status: 'COMING SOON',
-    minIncrement: 1000,
-  },
-  {
-    id: 'artwork-04',
-    lotNumber: 'LOT 04',
-    title: 'UNTITLED (LOT 04)',
-    artist: 'ARTIST TBA',
-    year: '2026',
-    medium: 'Painting on Canvas — Unveiling Nov 2026',
-    dimensions: 'Unrevealed',
-    image: null,
-    isComingSoon: true,
-    curatorialNote:
-      'Curatorial documentation, artwork titles, high-resolution plates, and opening bids for Lot 04 will be unveiled live during the November 2026 inaugural exhibition in Lagos.',
-    estimate: 'ESTIMATE ON REQUEST',
-    currentBid: null,
-    bidCount: 0,
-    status: 'COMING SOON',
-    minIncrement: 1000,
-  },
-  {
-    id: 'artwork-05',
-    lotNumber: 'LOT 05',
-    title: 'UNTITLED (LOT 05)',
-    artist: 'ARTIST TBA',
-    year: '2026',
-    medium: 'Painting on Canvas — Unveiling Nov 2026',
-    dimensions: 'Unrevealed',
-    image: null,
-    isComingSoon: true,
-    curatorialNote:
-      'Curatorial documentation, artwork titles, high-resolution plates, and opening bids for Lot 05 will be unveiled live during the November 2026 inaugural exhibition in Lagos.',
-    estimate: 'ESTIMATE ON REQUEST',
-    currentBid: null,
-    bidCount: 0,
-    status: 'COMING SOON',
-    minIncrement: 1000,
-  },
-  {
-    id: 'artwork-06',
-    lotNumber: 'LOT 06',
-    title: 'UNTITLED (LOT 06)',
-    artist: 'ARTIST TBA',
-    year: '2026',
-    medium: 'Painting on Canvas — Unveiling Nov 2026',
-    dimensions: 'Unrevealed',
-    image: null,
-    isComingSoon: true,
-    curatorialNote:
-      'Curatorial documentation, artwork titles, high-resolution plates, and opening bids for Lot 06 will be unveiled live during the November 2026 inaugural exhibition in Lagos.',
-    estimate: 'ESTIMATE ON REQUEST',
-    currentBid: null,
-    bidCount: 0,
-    status: 'COMING SOON',
-    minIncrement: 1000,
-  },
-  {
-    id: 'artwork-07',
-    lotNumber: 'LOT 07',
-    title: 'UNTITLED (LOT 07)',
-    artist: 'ARTIST TBA',
-    year: '2026',
-    medium: 'Painting on Canvas — Unveiling Nov 2026',
-    dimensions: 'Unrevealed',
-    image: null,
-    isComingSoon: true,
-    curatorialNote:
-      'Curatorial documentation, artwork titles, high-resolution plates, and opening bids for Lot 07 will be unveiled live during the November 2026 inaugural exhibition in Lagos.',
-    estimate: 'ESTIMATE ON REQUEST',
-    currentBid: null,
-    bidCount: 0,
-    status: 'COMING SOON',
-    minIncrement: 1000,
+    id: 'edge-of-becoming',
+    umbrella: 'HOME & AWAY',
+    editionLabel: 'INAUGURAL EXHIBITION • LAGOS, NOVEMBER 2026',
+    title: 'EDGE OF BECOMING',
+    enquiryEmail: ENQUIRY_EMAIL,
+    subtitle:
+      'SELECTED PAINTINGS EXPLORING MOVEMENT, MEMORY, AND TRANSFORMATION BETWEEN HOME AND ELSEWHERE.',
+    defaultOpen: true,
+    artworks: [
+      {
+        id: 'finding-neverland',
+        number: '01',
+        title: 'Finding Neverland',
+        artist: 'M?',
+        year: '2024',
+        medium: 'Acrylic on canvas',
+        dimensions: '36 × 20 in',
+        image: findingNeverlandImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'paranoias-child',
+        number: '02',
+        title: "Paranoia's Child",
+        artist: 'M?',
+        year: '2024',
+        medium: 'Acrylic and oil pastel on canvas',
+        dimensions: '3 × 2 ft',
+        image: paranoiasChildImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'still-in-beauty-and-in-chaos',
+        number: '03',
+        title: 'Still, in Beauty and in Chaos',
+        artist: 'M?',
+        year: '2022',
+        medium: 'Acrylic on canvas',
+        dimensions: '4 × 3 ft',
+        image: stillInBeautyImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'metal-face-iv',
+        number: '04',
+        title: 'Metal Face IV',
+        artist: 'M?',
+        year: '2026',
+        medium: 'Acrylic and spray paint on canvas',
+        dimensions: '3 × 3 ft',
+        image: metalFaceIvImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+    ],
   },
 ];
 
-export default ARTWORKS;
+export const ARTWORKS = EXHIBITIONS[0].artworks;
+
+export default EXHIBITIONS;

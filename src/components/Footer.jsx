@@ -6,9 +6,18 @@ export function Footer() {
     <footer className="site-footer site-container">
       <div className="footer-divider" aria-hidden="true"></div>
       <div className="footer-content">
-        {/* Left: Wordmark */}
+        {/* Left: Wordmark & Instagram */}
         <div className="footer-left">
           <span className="footer-brand">HOME &amp; AWAY</span>
+          <a
+            href="https://www.instagram.com/homeandaway.art"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-imprint footer-instagram-link"
+            aria-label="Follow @homeandaway.art on Instagram"
+          >
+            INSTAGRAM • @HOMEANDAWAY.ART
+          </a>
         </div>
 
         {/* Center/Nav: Optional Quiet Quick Links */}
