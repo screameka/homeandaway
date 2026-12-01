@@ -7,6 +7,9 @@ import findingNeverlandImg from '../assets/artworks/finding-neverland.jpg';
 import paranoiasChildImg from '../assets/artworks/paranoias-child.jpg';
 import stillInBeautyImg from '../assets/artworks/still-in-beauty-and-in-chaos.jpg';
 import metalFaceIvImg from '../assets/artworks/metal-face-iv.jpg';
+import starGirlImg from '../assets/artworks/star-girl.jpg';
+import becomingImg from '../assets/artworks/becoming.jpg';
+import heldImg from '../assets/artworks/held.jpg';
 
 export const ENQUIRY_EMAIL = 'thealienculture@gmail.com';
 
@@ -66,6 +69,42 @@ export const EXHIBITIONS = [
         medium: 'Acrylic and spray paint on canvas',
         dimensions: '3 × 3 ft',
         image: metalFaceIvImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'star-girl',
+        number: '05',
+        title: 'Star Girl',
+        artist: 'Ledum',
+        year: '2026',
+        medium: 'Acrylic, spray paint, & pastel on canvas',
+        dimensions: '3.5 × 3.5 ft',
+        image: starGirlImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'becoming',
+        number: '06',
+        title: 'Becoming',
+        artist: 'Mohart',
+        year: '2025',
+        medium: 'Acrylic on canvas',
+        dimensions: '30 × 40 in',
+        image: becomingImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'held',
+        number: '07',
+        title: 'Held',
+        artist: 'Mohart',
+        year: '2025',
+        medium: 'Acrylic on canvas',
+        dimensions: '36 × 48 in',
+        image: heldImg,
         enquiryEmail: ENQUIRY_EMAIL,
         curatorialNote: '',
       },
