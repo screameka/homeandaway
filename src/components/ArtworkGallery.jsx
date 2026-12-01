@@ -12,10 +12,13 @@ export function ArtworkGallery() {
   );
   const [selectedEntry, setSelectedEntry] = useState(null); // { artwork, exhibition }
 
-  // Auto-expand if URL contains #works hash
+  // Auto-expand if URL contains #gallery hash
   useEffect(() => {
     const handleHashCheck = () => {
-      if (window.location.hash === '#works' && EXHIBITIONS.length > 0) {
+      if (
+        (window.location.hash === '#gallery' || window.location.hash === '#works') &&
+        EXHIBITIONS.length > 0
+      ) {
         setOpenExhibitions((prev) => ({
           ...prev,
           [EXHIBITIONS[0].id]: true,
@@ -43,7 +46,7 @@ export function ArtworkGallery() {
   };
 
   return (
-    <section id="works" className="artwork-gallery-section site-container">
+    <section id="gallery" className="artwork-gallery-section site-container">
       <div className="exhibitions-stack">
         {EXHIBITIONS.map((exhibition) => {
           const isExpanded = !!openExhibitions[exhibition.id];
