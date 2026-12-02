@@ -10,6 +10,7 @@ import metalFaceIvImg from '../assets/artworks/metal-face-iv.jpg';
 import starGirlImg from '../assets/artworks/star-girl.jpg';
 import becomingImg from '../assets/artworks/becoming.jpg';
 import heldImg from '../assets/artworks/held.jpg';
+import goBigOrGoHomeImg from '../assets/artworks/go-big-or-go-home.jpg';
 
 export const ENQUIRY_EMAIL = 'thealienculture@gmail.com';
 
@@ -105,6 +106,18 @@ export const EXHIBITIONS = [
         medium: 'Acrylic on canvas',
         dimensions: '36 × 48 in',
         image: heldImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'go-big-or-go-home',
+        number: '08',
+        title: 'Go Big or Go Home',
+        artist: 'Nicole Itoya',
+        year: '2026',
+        medium: 'Acrylic on canvas',
+        dimensions: '36 × 49 in',
+        image: goBigOrGoHomeImg,
         enquiryEmail: ENQUIRY_EMAIL,
         curatorialNote: '',
       },
