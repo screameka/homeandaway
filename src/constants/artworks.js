@@ -12,6 +12,7 @@ import becomingImg from '../assets/artworks/becoming.jpg';
 import heldImg from '../assets/artworks/held.jpg';
 import goBigOrGoHomeImg from '../assets/artworks/go-big-or-go-home.jpg';
 import weCarryPiecesImg from '../assets/artworks/we-carry-pieces-of-one-another.jpg';
+import theRageOfBecomingImg from '../assets/artworks/the-rage-of-becoming.jpg';
 
 export const ENQUIRY_EMAIL = 'thealienculture@gmail.com';
 
@@ -131,6 +132,18 @@ export const EXHIBITIONS = [
         medium: 'Acrylic on canvas',
         dimensions: '60 × 60 in',
         image: weCarryPiecesImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'the-rage-of-becoming',
+        number: '10',
+        title: 'The Rage of Becoming',
+        artist: 'Nicole Itoya',
+        year: '2026',
+        medium: 'Acrylic on canvas',
+        dimensions: '48 × 60 in',
+        image: theRageOfBecomingImg,
         enquiryEmail: ENQUIRY_EMAIL,
         curatorialNote: '',
       },
