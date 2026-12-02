@@ -11,6 +11,7 @@ import starGirlImg from '../assets/artworks/star-girl.jpg';
 import becomingImg from '../assets/artworks/becoming.jpg';
 import heldImg from '../assets/artworks/held.jpg';
 import goBigOrGoHomeImg from '../assets/artworks/go-big-or-go-home.jpg';
+import weCarryPiecesImg from '../assets/artworks/we-carry-pieces-of-one-another.jpg';
 
 export const ENQUIRY_EMAIL = 'thealienculture@gmail.com';
 
@@ -118,6 +119,18 @@ export const EXHIBITIONS = [
         medium: 'Acrylic on canvas',
         dimensions: '36 × 49 in',
         image: goBigOrGoHomeImg,
+        enquiryEmail: ENQUIRY_EMAIL,
+        curatorialNote: '',
+      },
+      {
+        id: 'we-carry-pieces-of-one-another',
+        number: '09',
+        title: 'We Carry Pieces of One Another',
+        artist: 'Nicole Itoya',
+        year: '2026',
+        medium: 'Acrylic on canvas',
+        dimensions: '60 × 60 in',
+        image: weCarryPiecesImg,
         enquiryEmail: ENQUIRY_EMAIL,
         curatorialNote: '',
       },
